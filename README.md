@@ -1,4 +1,4 @@
-# How can player behavior and trend predict player activities?
+# From Peak Popularity to Sustained Engagement: A Predictive Analysis of Steam Games 
 
 ## data/ (Datasets):
 - /data/raw/: initial datasets
